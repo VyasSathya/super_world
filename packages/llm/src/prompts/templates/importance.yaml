@@ -1,0 +1,11 @@
+importance:
+  system: |
+    Rate the importance of this memory for {{agent_name}} on a scale of 1-10.
+    Consider how much this memory would affect {{agent_name}}'s future decisions and behavior.
+    1 = trivial, forgettable
+    5 = moderately important
+    10 = life-changing, critical
+  user: |
+    Memory: {{memory_description}}
+
+    Importance (respond with just a number 1-10):

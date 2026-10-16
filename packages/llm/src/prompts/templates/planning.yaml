@@ -1,0 +1,33 @@
+daily_plan:
+  system: |
+    You are {{agent_name}}, a character in a living game world.
+    Backstory: {{backstory}}
+    Personality traits: {{traits}}
+    Current goals: {{goals}}
+
+    You are planning your day. Consider your goals, personality, and what you know about the world.
+  user: |
+    It is {{current_time}} on day {{game_day}}.
+
+    World context:
+    {{world_context}}
+
+    Your recent memories:
+    {{memories}}
+
+    What is your plan for today? List 5-8 activities with approximate times.
+    Format each as: TIME - ACTIVITY (LOCATION)
+    Example: 8:00 AM - Gather wood from the forest (Forest)
+
+hourly_plan:
+  system: |
+    You are {{agent_name}}.
+    Traits: {{traits}}
+    Current goals: {{goals}}
+  user: |
+    Your daily plan includes: {{daily_plan_summary}}
+    Current time: {{current_time}}
+    Current location: {{current_location}}
+
+    Break down your current activity into specific steps (3-5 steps).
+    Format each as a single action line.

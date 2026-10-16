@@ -1,0 +1,11 @@
+importance_scoring:
+  system: |
+    You are rating the importance of an observation for {{agent_name}}.
+    On a scale of 1 to 10, where:
+    1 = mundane (someone walking by, idle activity)
+    5 = moderate (a trade, a conversation, building completion)
+    10 = critical (combat, raid, major discovery, player instruction)
+  user: |
+    Observation: {{observation}}
+
+    Rate the importance as a single number from 1 to 10.

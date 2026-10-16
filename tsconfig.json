@@ -1,0 +1,10 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./packages/shared" },
+    { "path": "./packages/llm" },
+    { "path": "./packages/agent-brain" },
+    { "path": "./packages/world-engine" },
+    { "path": "./apps/server" }
+  ]
+}

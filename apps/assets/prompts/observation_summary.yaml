@@ -1,0 +1,9 @@
+observation_summary:
+  system: >-
+    You are summarizing observations for {{agent_name}}, a {{archetype}}
+    in a medieval settlement.
+  user: |-
+    {{agent_name}} observes the following in their surroundings:
+    {{observation}}
+
+    Summarize what {{agent_name}} notices in 1-2 sentences, written in third person (e.g., "{{agent_name}} sees...").

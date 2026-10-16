@@ -1,0 +1,40 @@
+{
+  "name": "super-world",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "pnpm@9.15.4",
+  "scripts": {
+    "dev": "turbo run dev",
+    "dev:server": "turbo run dev --filter=@super-world/server",
+    "build": "turbo run build",
+    "typecheck": "turbo run typecheck",
+    "lint": "turbo run lint",
+    "test": "vitest",
+    "test:run": "vitest run",
+    "test:coverage": "vitest run --coverage",
+    "clean": "turbo run clean && rm -rf node_modules",
+    "clean:all": "rm -rf node_modules apps/*/node_modules packages/*/node_modules .turbo apps/*/.turbo packages/*/.turbo",
+    "format": "prettier --write \"**/*.{ts,tsx,md,json}\"",
+    "reset": "pnpm clean:all && pnpm install"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.13",
+    "@types/jsonwebtoken": "^9.0.10",
+    "@vitest/coverage-v8": "^4.0.16",
+    "@vitest/ui": "^4.0.16",
+    "dotenv": "^17.2.3",
+    "prettier": "^3.4.2",
+    "tsx": "^4.21.0",
+    "turbo": "^2.3.3",
+    "typescript": "~5.9.2",
+    "vitest": "^4.0.16"
+  },
+  "engines": {
+    "node": ">=22.0.0",
+    "pnpm": ">=9.0.0"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.6.2",
+    "jsonwebtoken": "^9.0.3"
+  }
+}

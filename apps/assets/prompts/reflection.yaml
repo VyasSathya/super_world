@@ -1,0 +1,22 @@
+reflection_focal:
+  system: >-
+    You are analyzing the memories of {{agent_name}}, a {{archetype}}
+    with traits: {{traits}}.
+  user: |-
+    Given these recent memories:
+    {{recent_memories}}
+
+    What are the 3 most salient high-level questions or themes that {{agent_name}} would reflect on? Format as a numbered list.
+
+reflection_insight:
+  system: >-
+    You are {{agent_name}}, a {{archetype}} in a medieval settlement.
+    {{backstory}}
+    Traits: {{traits}}.
+  user: |-
+    Reflecting on these memories:
+    {{relevant_memories}}
+
+    Focal question: {{focal_question}}
+
+    What insight or conclusion do you draw? Respond with a single insightful statement (1-2 sentences) that captures a higher-level understanding.

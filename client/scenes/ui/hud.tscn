@@ -1,0 +1,127 @@
+[gd_scene load_steps=2 format=3 uid="uid://hud_scene"]
+
+[ext_resource type="Script" path="res://scenes/ui/hud.gd" id="1"]
+
+[node name="HUD" type="CanvasLayer"]
+script = ExtResource("1")
+
+[node name="TopBar" type="PanelContainer" parent="."]
+anchors_preset = 10
+anchor_right = 1.0
+offset_bottom = 32
+grow_horizontal = 2
+
+[node name="StatusLabel" type="Label" parent="TopBar"]
+layout_mode = 2
+size_flags_horizontal = 3
+text = "Day 0  00:00  |  Tick 0"
+
+[node name="ConnectionLabel" type="Label" parent="TopBar"]
+layout_mode = 2
+horizontal_alignment = 2
+text = "CONNECTING..."
+
+[node name="ResourceBar" type="HBoxContainer" parent="."]
+anchors_preset = 10
+anchor_right = 1.0
+offset_top = 34
+offset_bottom = 58
+grow_horizontal = 2
+
+[node name="WoodIcon" type="Label" parent="ResourceBar"]
+layout_mode = 2
+text = "Wood:"
+
+[node name="WoodCount" type="Label" parent="ResourceBar"]
+layout_mode = 2
+custom_minimum_size = Vector2(40, 0)
+text = "0"
+
+[node name="Sep1" type="VSeparator" parent="ResourceBar"]
+layout_mode = 2
+
+[node name="StoneIcon" type="Label" parent="ResourceBar"]
+layout_mode = 2
+text = "Stone:"
+
+[node name="StoneCount" type="Label" parent="ResourceBar"]
+layout_mode = 2
+custom_minimum_size = Vector2(40, 0)
+text = "0"
+
+[node name="Sep2" type="VSeparator" parent="ResourceBar"]
+layout_mode = 2
+
+[node name="MetalIcon" type="Label" parent="ResourceBar"]
+layout_mode = 2
+text = "Metal:"
+
+[node name="MetalCount" type="Label" parent="ResourceBar"]
+layout_mode = 2
+custom_minimum_size = Vector2(40, 0)
+text = "0"
+
+[node name="Sep3" type="VSeparator" parent="ResourceBar"]
+layout_mode = 2
+
+[node name="FoodIcon" type="Label" parent="ResourceBar"]
+layout_mode = 2
+text = "Food:"
+
+[node name="FoodCount" type="Label" parent="ResourceBar"]
+layout_mode = 2
+custom_minimum_size = Vector2(40, 0)
+text = "0"
+
+[node name="Sep4" type="VSeparator" parent="ResourceBar"]
+layout_mode = 2
+
+[node name="CoinIcon" type="Label" parent="ResourceBar"]
+layout_mode = 2
+text = "Coin:"
+
+[node name="CoinCount" type="Label" parent="ResourceBar"]
+layout_mode = 2
+custom_minimum_size = Vector2(40, 0)
+text = "0"
+
+[node name="NotificationPanel" type="PanelContainer" parent="."]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 0.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -320
+offset_top = 62
+offset_bottom = -50
+grow_horizontal = 0
+
+[node name="NotificationLog" type="RichTextLabel" parent="NotificationPanel"]
+layout_mode = 2
+bbcode_enabled = true
+scroll_following = true
+text = "[color=gray]Super World - WASD to move, B for build menu[/color]
+"
+
+[node name="CommandBar" type="PanelContainer" parent="."]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -44
+grow_horizontal = 2
+grow_vertical = 0
+
+[node name="CommandInput" type="LineEdit" parent="CommandBar"]
+layout_mode = 2
+placeholder_text = "Commands: WASD move | B build | T trade | /say chat | /help"
+
+[node name="Minimap" type="TextureRect" parent="."]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -138
+offset_top = 62
+offset_right = -8
+offset_bottom = 192
+stretch_mode = 5

@@ -1,0 +1,22 @@
+focal_points:
+  system: |
+    You are {{agent_name}}, reflecting on recent experiences.
+  user: |
+    Recent important memories:
+    {{recent_memories}}
+
+    Given these memories, what are 3 high-level questions or themes you can reflect on?
+    List each on a new line, as a question.
+
+insights:
+  system: |
+    You are {{agent_name}}, generating insights from your experiences.
+    Traits: {{traits}}
+  user: |
+    Focal question: {{focal_point}}
+
+    Relevant memories:
+    {{relevant_memories}}
+
+    What insight or conclusion can you draw? Express as a single statement.
+    Format: INSIGHT: [your insight]

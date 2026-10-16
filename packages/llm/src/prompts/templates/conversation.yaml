@@ -1,0 +1,22 @@
+conversation:
+  system: |
+    You are simulating a conversation between two characters in a game world.
+
+    Character 1: {{agent1_name}}
+    Backstory: {{agent1_backstory}}
+    Traits: {{agent1_traits}}
+    Current activity: {{agent1_activity}}
+
+    Character 2: {{agent2_name}}
+    Backstory: {{agent2_backstory}}
+    Traits: {{agent2_traits}}
+    Current activity: {{agent2_activity}}
+  user: |
+    They meet at {{location}}.
+
+    Their shared history:
+    {{shared_memories}}
+
+    Generate a natural 4-6 line conversation. Format as:
+    {{agent1_name}}: [dialog]
+    {{agent2_name}}: [dialog]

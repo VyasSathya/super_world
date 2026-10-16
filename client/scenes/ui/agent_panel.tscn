@@ -1,0 +1,59 @@
+[gd_scene load_steps=2 format=3 uid="uid://agent_panel_scene"]
+
+[ext_resource type="Script" path="res://scenes/ui/agent_panel.gd" id="1"]
+
+[node name="AgentPanel" type="PanelContainer"]
+script = ExtResource("1")
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 20
+offset_top = -180
+offset_right = 360
+offset_bottom = 180
+visible = false
+
+[node name="VBox" type="VBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="VBox"]
+layout_mode = 2
+horizontal_alignment = 1
+text = "Character"
+
+[node name="HSeparator" type="HSeparator" parent="VBox"]
+layout_mode = 2
+
+[node name="InfoLabel" type="RichTextLabel" parent="VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+custom_minimum_size = Vector2(0, 150)
+bbcode_enabled = true
+fit_content = true
+
+[node name="HSeparator2" type="HSeparator" parent="VBox"]
+layout_mode = 2
+
+[node name="AllianceSection" type="VBoxContainer" parent="VBox"]
+layout_mode = 2
+
+[node name="AllianceLabel" type="Label" parent="VBox/AllianceSection"]
+layout_mode = 2
+text = "No alliance"
+
+[node name="AllianceNameInput" type="LineEdit" parent="VBox/AllianceSection"]
+layout_mode = 2
+placeholder_text = "Alliance name..."
+
+[node name="CreateAllianceBtn" type="Button" parent="VBox/AllianceSection"]
+layout_mode = 2
+text = "Create Alliance"
+
+[node name="LeaveAllianceBtn" type="Button" parent="VBox/AllianceSection"]
+layout_mode = 2
+text = "Leave Alliance"
+visible = false
+
+[node name="CloseBtn" type="Button" parent="VBox"]
+layout_mode = 2
+text = "Close"

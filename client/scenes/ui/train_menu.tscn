@@ -1,0 +1,37 @@
+[gd_scene load_steps=2 format=3 uid="uid://train_menu_scene"]
+
+[ext_resource type="Script" path="res://scenes/ui/train_menu.gd" id="1"]
+
+[node name="TrainMenu" type="PanelContainer"]
+script = ExtResource("1")
+anchors_preset = 4
+anchor_top = 0.5
+anchor_bottom = 0.5
+offset_left = 20
+offset_top = -120
+offset_right = 360
+offset_bottom = 120
+visible = false
+
+[node name="VBox" type="VBoxContainer" parent="."]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="VBox"]
+layout_mode = 2
+horizontal_alignment = 1
+text = "Train Troops"
+
+[node name="HSeparator" type="HSeparator" parent="VBox"]
+layout_mode = 2
+
+[node name="TroopList" type="VBoxContainer" parent="VBox"]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="QueueLabel" type="Label" parent="VBox"]
+layout_mode = 2
+text = "Queue: empty"
+
+[node name="CloseBtn" type="Button" parent="VBox"]
+layout_mode = 2
+text = "Close"

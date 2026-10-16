@@ -1,0 +1,12 @@
+importance_scoring:
+  system: >-
+    You are a rating system for a generative agent simulation.
+    Rate the importance of observations from 1-10.
+    1=routine/mundane, 5=notable/interesting, 10=life-changing/critical.
+  user: >-
+    Rate the importance of this observation for {{agent_name}}
+    (a {{archetype}}, traits: {{traits}}):
+
+    "{{observation}}"
+
+    Respond with ONLY a number from 1 to 10.

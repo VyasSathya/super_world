@@ -1,0 +1,83 @@
+# Dependencies
+node_modules/
+apps/*/node_modules/
+packages/*/node_modules/
+
+# Environment (NEVER commit)
+.env
+.env.local
+.env.*.local
+
+# TypeScript
+*.tsbuildinfo
+
+# Turborepo
+.turbo/
+**/.turbo/
+
+# pnpm
+.pnpm-store/
+
+# Build outputs
+dist/
+build/
+.next/
+out/
+
+# Debug
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/settings.json
+.idea/
+
+# Godot
+client/.godot/
+client/export/
+client/*.import
+*.translation
+
+# Godot builds
+*.apk
+*.aab
+*.ipa
+*.exe
+*.dmg
+*.wasm
+*.pck
+
+# Reference repos (large, re-clone if needed)
+# references/
+
+# Test coverage
+coverage/
+
+# SQLite databases (local dev)
+*.db
+*.db-shm
+*.db-wal
+*.sqlite
+*.sqlite3
+
+# Source asset packs (copied into client/assets/)
+MedimonGames*/
+kenney_medieval-rts/
+Tiny Swords*/
+
+# Secrets
+secrets/
+*.pem
+*.key
+*.p8
+*.p12
+*.mobileprovision
+google-service-account.json
+
+# Tiny Swords asset pack (Pixel Frog) is not redistributable; download it yourself
+client/assets/tiny_swords/
