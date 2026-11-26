@@ -1,6 +1,6 @@
 # Super World - Supabase Setup
 
-Super World shares the **same Supabase project** as the Sparktory monorepo. This means:
+Super World shares the **same Supabase project** as the main monorepo. This means:
 - Same `auth.users` table = **same login** across VibeTasks, Coined, and Super World
 - Same `public.profiles` table = shared user identity
 - Super World data lives in its own `superworld` PostgreSQL schema
@@ -8,7 +8,7 @@ Super World shares the **same Supabase project** as the Sparktory monorepo. This
 ## Architecture
 
 ```
-Sparktory Supabase Project
+Shared Supabase Project
 ├── auth.users              ← Shared authentication (email, Google, Apple)
 ├── public schema           ← Shared: profiles, subscriptions, push_tokens, config
 ├── vibetasks schema        ← VibeTasks app data
@@ -44,7 +44,7 @@ When they open Super World, they log in with the **same credentials**. The game 
 ### 1. Copy Environment Variables
 
 The Supabase URL and keys are the same ones used by VibeTasks/Coined. Find them in:
-- Sparktory's `.env` files, OR
+- The main repo's `.env` files, OR
 - Supabase Dashboard → Settings → API
 
 ```bash
@@ -54,10 +54,10 @@ cp .env.example .env
 
 ### 2. Run the Migration (Local Dev)
 
-From the **Sparktory repo root** (where `supabase/` lives):
+From the **main repo root** (where `supabase/` lives):
 
 ```bash
-cd /c/Dev/sparktory
+cd <main repo>
 
 # If Supabase isn't running locally yet:
 supabase start
@@ -72,7 +72,7 @@ This creates the `superworld` schema and all tables in your local Supabase insta
 
 ### 3. Run the Migration (Production)
 
-From the Sparktory repo:
+From the main repo:
 
 ```bash
 # Link to production project (if not already linked)
@@ -179,7 +179,7 @@ import { getPublicSupabase } from './packages/supabase/src/client';
 
 const publicDb = getPublicSupabase();
 
-// Get user profile (shared across all Sparktory apps)
+// Get user profile (shared across all Thumbyard apps)
 const { data: profile } = await publicDb
   .from('profiles')
   .select('*')

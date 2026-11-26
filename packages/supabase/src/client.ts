@@ -4,7 +4,7 @@ let client: ReturnType<typeof createSupabaseClient> | null = null;
 
 /**
  * Get a singleton Supabase client for the SuperWorld game server.
- * Uses the same Sparktory Supabase project with the `superworld` schema.
+ * Uses the same shared Supabase project with the `superworld` schema.
  */
 export function getSupabase() {
   if (client) return client;
